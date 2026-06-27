@@ -1,20 +1,18 @@
-# Idea to App Lab
+# Doc Conduit
 
-Idea to App Lab turns startup idea prompts into AI-agent-ready app blueprint packets.
+Doc Conduit is the public home for practical AI-agent workflows, app blueprint packets, automation tools, and build journals.
 
-Each public repo is designed to be cloned, studied, forked, or used as a starting point for a build. A typical packet includes a product brief, PRD, MVP scope, implementation map, agent instructions, decision log, and legal stubs.
+## Projects
 
-## What lives here
-
-- Public app blueprint packets
-- Reusable launcher templates
-- Build journals and indexes
-- Agent workflow patterns for turning ideas into scoped MVP plans
+- **Idea-to-App Lab** - startup idea prompts turned into cloneable, AI-agent-ready app blueprint packets.
+- **Agent tooling** - reusable automations, GitHub Actions, and workflow playbooks for agent-assisted software work.
+- **Templates** - starter structures for scoped MVP planning, build packets, and agent handoffs.
 
 ## Attribution
 
-Some packets are inspired by public IdeaBrowser idea prompts. Idea to App Lab is independent and is not affiliated with IdeaBrowser.
+Some Idea-to-App Lab packets are inspired by public IdeaBrowser idea prompts. Doc Conduit is independent and is not affiliated with IdeaBrowser.
 
 ## Start Here
 
-Visit the catalog: https://github.com/Idea-to-App-Lab/idea-index
+- Idea catalog: https://github.com/DocConduit/idea-index
+- Packet template: https://github.com/DocConduit/launcher-template
