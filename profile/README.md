@@ -6,10 +6,15 @@ DocConduit is the public home for practical AI-agent workflows, launch packets, 
 
 | Repo | Purpose |
 | --- | --- |
-| [foundry-dashboard](https://github.com/DocConduit/foundry-dashboard) | Public front door for the hosted Foundry dashboard and open-core product model. |
 | [launcher-template](https://github.com/DocConduit/launcher-template) | Example packet structure for handoff-ready AI build teams. |
 | [idea-index](https://github.com/DocConduit/idea-index) | Public catalog of selected ideas and packets after review. |
-| [foundry-skill](https://github.com/DocConduit/foundry-skill) | Installable Foundry skill repo, private until ready for release. |
+
+## Private Product Repos
+
+| Repo | Purpose |
+| --- | --- |
+| `foundry-dashboard` | Private hosted beta dashboard and product console. |
+| `foundry-skill` | Installable Foundry skill repo, private until ready for release. |
 
 ## Private Lab
 
